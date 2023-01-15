@@ -1,0 +1,23 @@
+{
+  "name": "todo-zero",
+  "version": "1.0.0",
+  "description": "TODO app with vanilla backend and frontend for database practice",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "init-db": "node scripts/init-db.js"
+  },
+  "keywords": [
+    "todo",
+    "vanilla",
+    "database",
+    "practice"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.11.3"
+  }
+}
