@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO Zero</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>TODO Zero</h1>
+      <p class="subtitle">Простое управление задачами</p>
+      <div id="userInfo"></div>
+    </header>
+
+    <div id="authContainer"></div>
+
+    <div id="appContent" style="display: none;">
+      <div class="todo-form">
+        <input 
+          type="text" 
+          id="todoTitle" 
+          placeholder="Что нужно сделать?" 
+          class="input-title"
+        >
+        <textarea 
+          id="todoDescription" 
+          placeholder="Добавьте описание (необязательно)" 
+          class="input-description"
+        ></textarea>
+        <button id="addTodoBtn" class="btn btn-primary">Добавить задачу</button>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="active">Активные</button>
+        <button class="filter-btn" data-filter="completed">Выполненные</button>
+      </div>
+
+      <div id="loading" class="loading" style="display: none;">
+        Загрузка...
+      </div>
+
+      <div id="error" class="error" style="display: none;"></div>
+
+      <ul id="todoList" class="todo-list"></ul>
+
+      <div id="emptyState" class="empty-state" style="display: none;">
+        <p>Пока нет задач. Добавьте первую!</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
+
