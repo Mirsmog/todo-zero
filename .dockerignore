@@ -1,0 +1,18 @@
+# .dockerignore
+
+node_modules
+npm-debug.log
+.env
+.env.local
+.git
+.gitignore
+README.md
+CLEAN_CODE.md
+memory.md
+*.md
+.DS_Store
+dist
+build
+coverage
+.nyc_output
+
